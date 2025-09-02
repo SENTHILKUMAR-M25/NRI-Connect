@@ -3,6 +3,7 @@ import { useDispatch } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { setUser } from '../../slice/User';
 import loginbg from '../../assets/NRI.png';
+import logo from "../../../public/Home/logo.png"
 
 const SignUp = () => {
   const dispatch = useDispatch();
@@ -71,7 +72,7 @@ const SignUp = () => {
 console.log(formData);
 
   return (
-    <div className="min-h-screen py-12 flex absolute w-full top-0 flex-col lg:flex-row bg-white">
+    <div className="min-h-screen  py-12 flex relative w-full top-0 flex-col lg:flex-row bg-white">
       {/* Left Side */}
       <div
         className="w-full m-4  lg:m-7 lg:w-1/2 flex flex-col rounded-bl-4xl rounded-tr-4xl justify-center items-center p-8 relative bg-green-600 bg-cover bg-center"
@@ -80,8 +81,8 @@ console.log(formData);
         <div className="absolute top-0 left-0 w-40 h-40 bg-white rounded-br-full hidden lg:block"></div>
         <div className="absolute bottom-0 right-0 w-40 h-40 bg-white rounded-tl-full hidden lg:block"></div>
 
-        <div className="relative z-10 flex flex-col items-center text-center text-white bg-black/40 p-6 rounded-xl">
-          <h2 className="text-3xl font-bold mb-4">Join Us!</h2>
+        <div className= "relative z-10 flex flex-col items-center text-center text-white bg-black/40 p-6 rounded-xl">
+         <img src={logo} alt="" className='h-20 w-20'/> <h2 className="text-3xl font-bold mb-4">Join Us!</h2>
           <p className="text-base max-w-xs mb-8">
             Create your account to get started and enjoy our services.
           </p>

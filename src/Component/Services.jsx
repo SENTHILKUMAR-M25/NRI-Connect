@@ -77,27 +77,6 @@ export default function Services() {
       </motion.h2>
 
       {/* Service Cards */}
-      {/* <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {services.map((service, index) => (
-          <motion.div
-            key={index}
-            variants={cardVariants}
-            onClick={() => navigate(service.path)}
-            className="cursor-pointer bg-white shadow-lg rounded-xl p-6 hover:shadow-2xl hover:scale-105 hover:shadow-blue-500 transition-transform duration-300 border border-gray-100"
-            whileHover={{ scale: 1.05, y: -5 }}
-            whileTap={{ scale: 0.98 }}
-             style={{ backgroundImage: `url(${service.img})` }}
-
-          >
-            <h3 className="text-lg md:text-xl font-semibold mb-3 text-gray-800">
-              {service.title}
-            </h3>
-            <p className="text-gray-600 text-sm md:text-base">
-              {service.description}
-            </p>
-          </motion.div>
-        ))}
-      </div> */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {services.map((service, index) => (
           <motion.div
@@ -109,10 +88,10 @@ export default function Services() {
             whileTap={{ scale: 0.98 }}
           >
             {/* Image */}
-            <div className="h-40 w-full bg-cover bg-center" style={{ backgroundImage: `url(${service.img})` }}></div>
+            <div className="h-40 w-full bg-cover bg-center " style={{ backgroundImage: `url(${service.img})` }}></div>
 
             {/* Text */}
-            <div className="p-6">
+            <div className="p-6 hover:bg-blue-400 hover:text-white">
               <h3 className="text-lg md:text-xl font-semibold mb-3 text-gray-800">
                 {service.title}
               </h3>

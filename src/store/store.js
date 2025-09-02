@@ -8,7 +8,7 @@ export const store = configureStore({
   reducer: {
      property: propertyReducer,
      userinfo:UserReducer,
-     employee: employeeReducer,
+     employees: employeeReducer,
      feedback: feedbackReducer,
    
   },

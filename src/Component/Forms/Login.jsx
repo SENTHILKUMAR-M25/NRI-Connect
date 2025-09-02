@@ -4,6 +4,7 @@ import { useDispatch } from 'react-redux';
 import { Link, useNavigate } from 'react-router-dom';
 import { setUser } from '../../slice/User';
 import loginbg from '../../assets/NRI.png';
+import logo from "../../../public/Home/logo.png"
 
 const Login = () => {
   const dispatch = useDispatch();
@@ -75,10 +76,10 @@ const Login = () => {
 
   return (
 
-    <div className="min-h-screen flex items-center justify-center bg-gray-50 p-4">
+    <div className="min-h-screen  flex relative top-20 items-center justify-center bg-gray-50 p-4">
       <div className="w-full max-w-6xl flex flex-col lg:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl">
         {/* Left Side - Graphic Panel */}
-        <div className="relative w-full lg:w-1/2 bg-gradient-to-br from-green-600 to-green-800 p-12 flex flex-col justify-center">
+        <div className="relative w-full  lg:w-1/2 bg-gradient-to-br from-blue-600 to-blue-800 p-12 flex flex-col justify-center">
           {/* Decorative elements */}
           <div className="absolute top-0 left-0 w-40 h-40 bg-white/20 rounded-br-full"></div>
           <div className="absolute bottom-0 right-0 w-40 h-40 bg-white/20 rounded-tl-full"></div>
@@ -86,7 +87,7 @@ const Login = () => {
           {/* Content */}
           <div className="relative z-10 text-center text-white">
             <div className="mb-8 flex justify-center">
-              <img src="/logo.svg" alt="Logo" className="w-20 h-20" />
+              <img src={logo} alt="Logo" className="w-20 h-20" />
             </div>
             <h2 className="text-4xl font-bold mb-4">Welcome Back!</h2>
             <p className="text-lg max-w-md mx-auto mb-8 opacity-90">

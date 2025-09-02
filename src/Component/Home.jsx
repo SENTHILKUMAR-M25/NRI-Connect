@@ -10,9 +10,9 @@ import home2 from '../../public/Home/Home2.jpg'
 import home3 from '../../public/Home/Home3.jpg'
 import home4 from '../../public/Home/Home4.jpg'
 import home5 from '../../public/Home/Home5.jpg'
-import Buyingservice from '../../public/service/buyingservice.jpg'
-import Homeservice from '../../public/service/homeservice.jpg'
-import Sellingservice from '../../public/service/sellingservice.jpg'
+import Buyingservice from '../../public/service/Buyingservice.jpg'
+import Homeservice from '../../public/service/Homeservice.jpg'
+import Sellingservice from '../../public/service/Sellingservice.jpg'
 
 
 function Home() {
@@ -160,7 +160,7 @@ function Home() {
                 </button>
               </Link>
             </motion.div>
-            {user?.role === "admin" && (
+   {/* //         {user?.role === "admin" && ( */}
               <motion.div variants={fadeUp} className="flex-1 min-w-[160px] max-w-[220px]">
                 <Link to="/hiring" className="block w-full">
                   <button
@@ -170,7 +170,8 @@ function Home() {
                     Hiring
                   </button>
                 </Link>
-              </motion.div>)}
+              </motion.div>
+              {/* )} */}
             <motion.div variants={fadeUp} className="flex-1 min-w-[160px] max-w-[220px]">
               <Link to="/feedback" className="block w-full">
                 <button
