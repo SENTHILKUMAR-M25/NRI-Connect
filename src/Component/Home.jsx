@@ -160,7 +160,7 @@ function Home() {
                 </button>
               </Link>
             </motion.div>
-   {/* //         {user?.role === "admin" && ( */}
+            {user?.role === "admin" && ( 
               <motion.div variants={fadeUp} className="flex-1 min-w-[160px] max-w-[220px]">
                 <Link to="/hiring" className="block w-full">
                   <button
@@ -171,7 +171,7 @@ function Home() {
                   </button>
                 </Link>
               </motion.div>
-              {/* )} */}
+              )} 
             <motion.div variants={fadeUp} className="flex-1 min-w-[160px] max-w-[220px]">
               <Link to="/feedback" className="block w-full">
                 <button
